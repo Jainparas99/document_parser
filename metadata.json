@@ -1,0 +1,7 @@
+{
+  "name": "Document Intelligence Studio",
+  "description": "A high-performance document analysis platform using Gemini to parse, analyze, and query multiple documents with citations, entity extraction, and side-by-side comparison.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
